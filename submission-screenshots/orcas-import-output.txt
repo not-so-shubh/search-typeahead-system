@@ -1,0 +1,9 @@
+ORCAS import complete.
+Input file: /Users/shubhjaiswal/Downloads/orcas.tsv.gz
+Rows processed: 10000
+Malformed rows skipped: 0
+Unique queries found: 6264
+Suggestions imported: 1000
+Min count: 1
+Top N: 1000
+Trie rebuilt successfully.

@@ -1,0 +1,3 @@
+Seed data loaded successfully.
+Suggestions upserted: 40
+Trending suggestions seeded: 18

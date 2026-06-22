@@ -1,0 +1,71 @@
+name: search-typeahead-system
+services:
+  backend:
+    build:
+      context: /Users/shubhjaiswal/HLD101/search-typeahead-system
+      dockerfile: Dockerfile
+    depends_on:
+      postgres:
+        condition: service_healthy
+        required: true
+      redis:
+        condition: service_started
+        required: true
+    environment:
+      ADMIN_TOKEN: dev-admin-token
+      CACHE_BACKEND: redis
+      DATABASE_URL: postgresql+psycopg://typeahead:typeahead@postgres:5432/typeahead
+      LOG_LEVEL: INFO
+      REDIS_URL: redis://redis:6379/0
+    networks:
+      default: null
+    ports:
+      - mode: ingress
+        target: 8000
+        published: "8000"
+        protocol: tcp
+    volumes:
+      - type: bind
+        source: /Users/shubhjaiswal/HLD101/search-typeahead-system/data
+        target: /app/data
+        bind: {}
+  postgres:
+    environment:
+      POSTGRES_DB: typeahead
+      POSTGRES_PASSWORD: typeahead
+      POSTGRES_USER: typeahead
+    healthcheck:
+      test:
+        - CMD-SHELL
+        - pg_isready -U typeahead -d typeahead
+      timeout: 5s
+      interval: 5s
+      retries: 10
+    image: postgres:16-alpine
+    networks:
+      default: null
+    ports:
+      - mode: ingress
+        target: 5432
+        published: "5432"
+        protocol: tcp
+    volumes:
+      - type: volume
+        source: postgres-data
+        target: /var/lib/postgresql/data
+        volume: {}
+  redis:
+    image: redis:7-alpine
+    networks:
+      default: null
+    ports:
+      - mode: ingress
+        target: 6379
+        published: "6379"
+        protocol: tcp
+networks:
+  default:
+    name: search-typeahead-system_default
+volumes:
+  postgres-data:
+    name: search-typeahead-system_postgres-data

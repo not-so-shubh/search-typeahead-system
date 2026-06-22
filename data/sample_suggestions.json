@@ -1,0 +1,322 @@
+[
+  {
+    "text": "iphone",
+    "category": "electronics",
+    "search_count": 160000,
+    "click_count": 72000,
+    "conversion_count": 14500,
+    "business_boost": 0.10
+  },
+  {
+    "text": "iphone 15",
+    "category": "electronics",
+    "search_count": 140000,
+    "click_count": 64000,
+    "conversion_count": 12800,
+    "business_boost": 0.08
+  },
+  {
+    "text": "iphone 15 pro",
+    "category": "electronics",
+    "search_count": 120000,
+    "click_count": 54000,
+    "conversion_count": 11100,
+    "business_boost": 0.08
+  },
+  {
+    "text": "iphone 16",
+    "category": "electronics",
+    "search_count": 155000,
+    "click_count": 69000,
+    "conversion_count": 13900,
+    "business_boost": 0.12
+  },
+  {
+    "text": "iphone case",
+    "category": "accessories",
+    "search_count": 90000,
+    "click_count": 42000,
+    "conversion_count": 9200,
+    "business_boost": 0.05
+  },
+  {
+    "text": "iphone charger",
+    "category": "accessories",
+    "search_count": 85000,
+    "click_count": 36500,
+    "conversion_count": 7800,
+    "business_boost": 0.05
+  },
+  {
+    "text": "iphone screen protector",
+    "category": "accessories",
+    "search_count": 70000,
+    "click_count": 31800,
+    "conversion_count": 6900,
+    "business_boost": 0.04
+  },
+  {
+    "text": "ipad",
+    "category": "electronics",
+    "search_count": 95000,
+    "click_count": 41000,
+    "conversion_count": 8100,
+    "business_boost": 0.06
+  },
+  {
+    "text": "ipad case",
+    "category": "accessories",
+    "search_count": 55000,
+    "click_count": 24400,
+    "conversion_count": 5600,
+    "business_boost": 0.04
+  },
+  {
+    "text": "macbook",
+    "category": "electronics",
+    "search_count": 130000,
+    "click_count": 59000,
+    "conversion_count": 10300,
+    "business_boost": 0.09
+  },
+  {
+    "text": "macbook air",
+    "category": "electronics",
+    "search_count": 115000,
+    "click_count": 52000,
+    "conversion_count": 9800,
+    "business_boost": 0.08
+  },
+  {
+    "text": "macbook pro",
+    "category": "electronics",
+    "search_count": 105000,
+    "click_count": 48000,
+    "conversion_count": 9100,
+    "business_boost": 0.08
+  },
+  {
+    "text": "laptop",
+    "category": "electronics",
+    "search_count": 125000,
+    "click_count": 57000,
+    "conversion_count": 9900,
+    "business_boost": 0.06
+  },
+  {
+    "text": "laptop bag",
+    "category": "accessories",
+    "search_count": 45000,
+    "click_count": 20200,
+    "conversion_count": 4800,
+    "business_boost": 0.03
+  },
+  {
+    "text": "laptop stand",
+    "category": "accessories",
+    "search_count": 35000,
+    "click_count": 15600,
+    "conversion_count": 3500,
+    "business_boost": 0.03
+  },
+  {
+    "text": "laptop charger",
+    "category": "accessories",
+    "search_count": 32000,
+    "click_count": 14100,
+    "conversion_count": 3100,
+    "business_boost": 0.03
+  },
+  {
+    "text": "samsung phone",
+    "category": "electronics",
+    "search_count": 92000,
+    "click_count": 40700,
+    "conversion_count": 8400,
+    "business_boost": 0.05
+  },
+  {
+    "text": "samsung galaxy",
+    "category": "electronics",
+    "search_count": 88000,
+    "click_count": 39200,
+    "conversion_count": 8050,
+    "business_boost": 0.05
+  },
+  {
+    "text": "headphones",
+    "category": "electronics",
+    "search_count": 100000,
+    "click_count": 45500,
+    "conversion_count": 8700,
+    "business_boost": 0.05
+  },
+  {
+    "text": "wireless headphones",
+    "category": "electronics",
+    "search_count": 87000,
+    "click_count": 39800,
+    "conversion_count": 8100,
+    "business_boost": 0.05
+  },
+  {
+    "text": "bluetooth speaker",
+    "category": "electronics",
+    "search_count": 64000,
+    "click_count": 28400,
+    "conversion_count": 5700,
+    "business_boost": 0.04
+  },
+  {
+    "text": "gaming laptop",
+    "category": "gaming",
+    "search_count": 76000,
+    "click_count": 34400,
+    "conversion_count": 7100,
+    "business_boost": 0.06
+  },
+  {
+    "text": "gaming mouse",
+    "category": "gaming",
+    "search_count": 53000,
+    "click_count": 23800,
+    "conversion_count": 5300,
+    "business_boost": 0.04
+  },
+  {
+    "text": "gaming keyboard",
+    "category": "gaming",
+    "search_count": 50000,
+    "click_count": 22600,
+    "conversion_count": 5000,
+    "business_boost": 0.04
+  },
+  {
+    "text": "running shoes",
+    "category": "apparel",
+    "search_count": 84000,
+    "click_count": 37000,
+    "conversion_count": 7800,
+    "business_boost": 0.04
+  },
+  {
+    "text": "nike shoes",
+    "category": "apparel",
+    "search_count": 78000,
+    "click_count": 34600,
+    "conversion_count": 7350,
+    "business_boost": 0.05
+  },
+  {
+    "text": "adidas shoes",
+    "category": "apparel",
+    "search_count": 66000,
+    "click_count": 29400,
+    "conversion_count": 6400,
+    "business_boost": 0.04
+  },
+  {
+    "text": "coffee maker",
+    "category": "home",
+    "search_count": 61000,
+    "click_count": 27000,
+    "conversion_count": 6200,
+    "business_boost": 0.04
+  },
+  {
+    "text": "air fryer",
+    "category": "home",
+    "search_count": 72000,
+    "click_count": 32600,
+    "conversion_count": 7200,
+    "business_boost": 0.04
+  },
+  {
+    "text": "water bottle",
+    "category": "home",
+    "search_count": 69000,
+    "click_count": 30200,
+    "conversion_count": 6800,
+    "business_boost": 0.03
+  },
+  {
+    "text": "backpack",
+    "category": "accessories",
+    "search_count": 74000,
+    "click_count": 33300,
+    "conversion_count": 7100,
+    "business_boost": 0.04
+  },
+  {
+    "text": "office chair",
+    "category": "furniture",
+    "search_count": 58000,
+    "click_count": 25800,
+    "conversion_count": 5600,
+    "business_boost": 0.04
+  },
+  {
+    "text": "desk lamp",
+    "category": "furniture",
+    "search_count": 41000,
+    "click_count": 18300,
+    "conversion_count": 4200,
+    "business_boost": 0.03
+  },
+  {
+    "text": "monitor",
+    "category": "electronics",
+    "search_count": 83000,
+    "click_count": 37400,
+    "conversion_count": 7600,
+    "business_boost": 0.05
+  },
+  {
+    "text": "4k monitor",
+    "category": "electronics",
+    "search_count": 65000,
+    "click_count": 29200,
+    "conversion_count": 6300,
+    "business_boost": 0.05
+  },
+  {
+    "text": "usb c cable",
+    "category": "accessories",
+    "search_count": 57000,
+    "click_count": 25000,
+    "conversion_count": 5900,
+    "business_boost": 0.04
+  },
+  {
+    "text": "power bank",
+    "category": "accessories",
+    "search_count": 60000,
+    "click_count": 26600,
+    "conversion_count": 6100,
+    "business_boost": 0.04
+  },
+  {
+    "text": "kindle",
+    "category": "electronics",
+    "search_count": 44000,
+    "click_count": 19500,
+    "conversion_count": 4600,
+    "business_boost": 0.03
+  },
+  {
+    "text": "smart watch",
+    "category": "electronics",
+    "search_count": 69000,
+    "click_count": 31000,
+    "conversion_count": 6700,
+    "business_boost": 0.05
+  },
+  {
+    "text": "fitness tracker",
+    "category": "electronics",
+    "search_count": 52000,
+    "click_count": 23200,
+    "conversion_count": 5200,
+    "business_boost": 0.04
+  }
+]

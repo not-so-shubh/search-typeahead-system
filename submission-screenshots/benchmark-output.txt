@@ -1,0 +1,12 @@
+Benchmark complete.
+Base URL: http://127.0.0.1:8000
+Requests: 100
+Concurrency: 10
+Successful responses: 100
+Failed responses: 0
+Throughput: 2823.74 req/s
+Average latency: 3.31 ms
+p50 latency: 3.23 ms
+p95 latency: 4.42 ms
+p99 latency: 4.79 ms
+Cache hit ratio: 96.00%

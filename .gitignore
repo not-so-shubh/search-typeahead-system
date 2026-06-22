@@ -1,0 +1,13 @@
+.env
+.DS_Store
+.venv/
+__pycache__/
+.pytest_cache/
+*.py[cod]
+typeahead.db
+*.sqlite
+*.sqlite3
+data/orcas.tsv.gz
+data/*.tsv.gz
+frontend-react/node_modules/
+frontend-react/dist/
